@@ -1,0 +1,10 @@
+{
+  "name": "@y3/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --import tsx src/server.ts",
+    "build": "tsc --noEmit -p ../../tsconfig.json",
+    "start": "node --import tsx src/server.ts"
+  }
+}
